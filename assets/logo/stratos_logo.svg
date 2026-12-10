@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#17243D"/>
+    </linearGradient>
+    <linearGradient id="prismTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="prismLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="prismRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </linearGradient>
+    <linearGradient id="wingGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A5F3FC" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="6"/>
+  <polygon points="256,396 122,318 256,262 390,318" fill="#0F172A" opacity="0.72"/>
+  <polygon points="256,112 132,272 256,342" fill="url(#prismLeft)"/>
+  <polygon points="256,112 380,272 256,342" fill="url(#prismRight)"/>
+  <polygon points="256,92 346,206 256,248 166,206" fill="url(#prismTop)"/>
+  <polygon points="256,172 302,226 256,280 210,226" fill="#E0F2FE" opacity="0.92"/>
+  <polygon points="104,234 178,196 164,226 116,252" fill="url(#wingGlow)"/>
+  <polygon points="408,234 334,196 348,226 396,252" fill="url(#wingGlow)"/>
+</svg>
