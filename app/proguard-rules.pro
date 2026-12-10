@@ -1,0 +1,4 @@
+-keep class com.stratos.launcher.** { *; }
+-keep class com.stratos.launcher.runtime.NativeJvmBridge { *; }
+-keep interface com.stratos.launcher.runtime.NativeLogCallback { *; }
+-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
