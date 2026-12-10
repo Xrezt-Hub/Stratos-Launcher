@@ -1,0 +1,2 @@
+-keep class com.stratos.launcher.runtime.NativeJvmBridge { *; }
+-keep interface com.stratos.launcher.runtime.NativeLogCallback { *; }
